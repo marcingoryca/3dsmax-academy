@@ -1,3 +1,10 @@
+FULL AI GENERATED PLATFORM at the moment!
+
+Use with caution and at own risk
+
+For now in Polish
+
+
 # WIZJA — akademia 3ds Maxa
 
 Interaktywna, polskojęzyczna platforma do nauki 3ds Maxa — od pierwszej bryły po świadomy lookdev i render produkcyjny. Projekt jest w całości statyczny: działa z pliku `index.html`, bez budowania, bez npm i bez zewnętrznych obrazów.
