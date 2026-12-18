@@ -2,8 +2,7 @@ FULL AI GENERATED PLATFORM at the moment!
 
 Use with caution and at own risk
 
-For now in Polish
-
+Polish and English versions
 
 # WIZJA — akademia 3ds Maxa
 
