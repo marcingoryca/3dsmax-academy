@@ -2,11 +2,20 @@ FULL AI GENERATED PLATFORM at the moment!
 
 Use with caution and at own risk
 
-Polish and English versions
+Dostępna w językach polskim i angielskim (przełącznik PL / EN w górnym pasku).
+
+**Polski** | [English](README.en.md)
 
 # WIZJA — akademia 3ds Maxa
 
 Interaktywna, polskojęzyczna platforma do nauki 3ds Maxa — od pierwszej bryły po świadomy lookdev i render produkcyjny. Projekt jest w całości statyczny: działa z pliku `index.html`, bez budowania, bez npm i bez zewnętrznych obrazów.
+
+## Języki (PL / EN)
+
+- Przełącznik **PL | EN** w nagłówku strony głównej i w górnym pasku platformy zmienia język bez przeładowania strony.
+- Wybrany język zapisuje się w `localStorage` pod kluczem `wizja-lang`; można też wymusić język parametrem `?lang=en` lub `?lang=pl`.
+- Polskie i angielskie zestawy treści (10 kursów, 41 lekcji) są ładowane równolegle z plików PL i katalogu `assets/js/data/en/`; `i18n.js` podmienia aktywne zestawy danych i tłumaczy interfejs.
+- Postęp, quizy i notatki (`wizja.v1`) są wspólne dla obu języków.
 
 ## Jak uruchomić
 
